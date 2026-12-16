@@ -35,6 +35,8 @@ Por seguridad de todos los usuarios, **no publiques vulnerabilidades ni fallos d
 2. Selecciona **Advisories** → **Report a vulnerability** para abrir un canal privado con el desarrollador.
 3. Incluye la versión exacta de APEXTITAN, tu versión de Windows (10/11 x64) y los pasos necesarios para reproducir el problema.
 
+Si no puedes usar GitHub, escribe a **bush_1988gjorge@outlook.com** (sin publicar los detalles en abierto).
+
 Recibirás una confirmación de recepción en un plazo aproximado de **72 horas laborables** junto con el estado de la evaluación.
 
 For the safety of all users, **please do not disclose security vulnerabilities publicly in the Issues tab**.
@@ -42,5 +44,7 @@ For the safety of all users, **please do not disclose security vulnerabilities p
 1. Open the **Security** tab in the top navigation bar of this repository.
 2. Select **Advisories** → **Report a vulnerability** to open a private report with the maintainer.
 3. Include your exact APEXTITAN version, Windows OS build (10/11 x64), and clear steps to reproduce the issue.
+
+If you can't use GitHub, email **bush_1988gjorge@outlook.com** (don't share the details publicly).
 
 You will receive an initial response within approximately **3 business days** with the evaluation status.
