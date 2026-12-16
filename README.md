@@ -37,4 +37,12 @@
 
 ---
 
+## Ediciones y Licencias / Editions & Licensing
+
+- **Edición Personal (Gratuita / Free):** Diagnóstico del sistema en lenguaje claro, lectura nativa de salud SMART en discos SSD/HDD, perfil estándar de optimización, reversión transaccional en 1 clic y revisiones del Taller sin límite de tiempo.
+- **Edición PRO — Pago único (1 PC: 14,99 € · Hogar 3 PCs: 24,99 €, IVA incluido):** Desbloquea todos los ajustes avanzados del Taller (red, DNS, latencia y privacidad), Triaje de seguridad de 5 capas, revisión de archivos, perfiles avanzados para simuladores/juegos e Informes A/B reales con exportación JSON/HTML.
+- **Edición TECH (USB) — Pago único (39,99 €, IVA incluido):** Licencia profesional vinculada al número de serie físico de tu pendrive USB, con Laboratorio forense completo, informes PDF para clientes y uso portable sin instalación.
+
+*Activación instantánea sin conexión mediante clave `APXT` desde el botón **Activar licencia** de la aplicación.*
+
 © 2026 **APEXTITAN SOFTWARE**
