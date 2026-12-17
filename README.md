@@ -66,4 +66,4 @@ https://github.com/user-attachments/assets/2ba5db0b-141f-49c6-9cda-9f291becc847
 © 2026 **APEXTITAN SOFTWARE**
 
 
-<img width="4032" height="1912" alt="image" src="https://github.com/user-attachments/assets/005a7d4b-5dc3-4171-96f1-ca5e66cb0cf8" />
+
