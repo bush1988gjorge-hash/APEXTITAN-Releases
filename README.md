@@ -1,5 +1,21 @@
 
 
+https://github.com/user-attachments/assets/2ba5db0b-141f-49c6-9cda-9f291becc847
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # APEXTITAN — Diagnóstico y Optimización Reversible para Windows 10 / 11
 
 **APEXTITAN** es una utilidad ligera de escritorio (x64) diseñada para analizar el estado real de tu equipo en lenguaje claro, supervisar la salud SMART de tus discos SSD/HDD y aplicar perfiles de rendimiento con reversión transaccional en 1 clic.
