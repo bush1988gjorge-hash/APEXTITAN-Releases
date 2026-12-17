@@ -46,4 +46,6 @@
 *Activación instantánea sin conexión mediante clave `APXT` desde el botón **Activar licencia** de la aplicación.*
 
 © 2026 **APEXTITAN SOFTWARE**
-<img width="4032" height="2175" alt="image" src="https://github.com/user-attachments/assets/dc88fa4f-59e3-4cca-bc8b-d8ca8fb11193" />
+
+
+<img width="4032" height="1912" alt="image" src="https://github.com/user-attachments/assets/005a7d4b-5dc3-4171-96f1-ca5e66cb0cf8" />
